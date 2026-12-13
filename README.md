@@ -137,9 +137,9 @@ Three rows from the dynamic scenario:
 
 ## Further development
 
-- **Real data and calibration:** replay measured day-ahead prices, weather and occupancy for a full heating season. Fit R and C to measured room temperatures, so the results reflect a real building rather than a stylised one.
-- **More agents and negotiation:** add agents for occupant preferences and grid flexibility across several rooms that share one power limit. Replace the single-step arbiter with a negotiation protocol, such as bids or the contract net protocol, and keep logging every exchange.
-- **Uncertainty:** introduce forecast errors and a mismatch between the prediction model and the simulated room. Compare the rule-based look-ahead with model predictive control, and report how often comfort holds under each.
+- **Learning agents:** replace rule-based proposals with agents that learn policies, for example through reinforcement learning, while the arbiter's comfort check remains a safety layer that a learned agent cannot bypass.
+- **Language interface:** use a language model to explain decisions to occupants in plain language and to turn their requests into constraints the agents can act on, with the arbiter keeping the final say.
+- **Scaling coordination:** move from two agents and one room to many agents across rooms, occupants and the grid, coordinating through negotiation rather than a single fixed rule, with every exchange logged.
 
 ## Data and licence
 
