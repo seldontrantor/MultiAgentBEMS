@@ -41,13 +41,16 @@ At every 15-minute step:
 
 ```mermaid
 flowchart LR
-    S["Room temperature, prices,<br/>weather, occupancy"] --> CA["Comfort agent<br/>reach setpoint"]
-    S --> EA["Energy agent<br/>curtail / pre-heat / coast"]
+    W["Weather, occupancy,<br/>setpoint schedule"] --> CA["Comfort agent<br/>reach setpoint"]
+    W --> EA["Energy agent<br/>curtail / pre-heat / coast"]
+    P["Price schedule"] --> EA
+    T["Room temperature"] --> CA & EA
     CA -- proposal --> AR{"Arbiter"}
     EA -- proposal --> AR
-    AR -- "1. keep comfort band<br/>2. lowest 4 h cost<br/>3. else least violation" --> H["Heater power"]
+    M["RC model<br/>(prediction)"] -. "next-step temperature,<br/>4 h cost with thermostat continuation" .-> AR
+    AR -- "1. comfort band, if next step occupied<br/>2. lowest 4 h cost<br/>3. else least violation" --> H["Heater power"]
     AR --> L[("Decision log")]
-    H --> R["RC room model"] --> S
+    H --> R["RC model<br/>(simulation)"] --> T
 ```
 
 ## Arbitration rule
