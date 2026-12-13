@@ -135,6 +135,12 @@ Three rows from the dynamic scenario:
 - **Rule-based arbiter:** the feasibility check looks one step ahead. The cost comparison uses a fixed 4 h horizon and ignores the value of heat still stored in the room at its end. This is why pre-heating is accepted only shortly before a peak. The horizon is shorter in the last 4 h of the simulation.
 - **Synthetic data:** a stylised price profile, a sinusoidal outdoor temperature and a fixed occupancy schedule over two identical days.
 
+## Further development
+
+- **Real data and calibration:** replay measured day-ahead prices, weather and occupancy for a full heating season. Fit R and C to measured room temperatures, so the results reflect a real building rather than a stylised one.
+- **More agents and negotiation:** add agents for occupant preferences and grid flexibility across several rooms that share one power limit. Replace the single-step arbiter with a negotiation protocol, such as bids or the contract net protocol, and keep logging every exchange.
+- **Uncertainty:** introduce forecast errors and a mismatch between the prediction model and the simulated room. Compare the rule-based look-ahead with model predictive control, and report how often comfort holds under each.
+
 ## Data and licence
 
 The price levels are stylised on day-ahead prices for the Netherlands obtained from [Energy-Charts](https://www.energy-charts.info) (Fraunhofer ISE), which credits Bundesnetzagentur | SMARD.de as the source, under CC BY 4.0. Code under the MIT licence; see `LICENSE`.
