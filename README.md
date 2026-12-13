@@ -35,6 +35,21 @@ It is a small, reproducible experiment, not an optimisation or learning method. 
 
 Both agents are rule-based.
 
+## Workflow
+
+At every 15-minute step:
+
+```mermaid
+flowchart LR
+    S["Room temperature, prices,<br/>weather, occupancy"] --> CA["Comfort agent<br/>reach setpoint"]
+    S --> EA["Energy agent<br/>curtail / pre-heat / coast"]
+    CA -- proposal --> AR{"Arbiter"}
+    EA -- proposal --> AR
+    AR -- "1. keep comfort band<br/>2. lowest 4 h cost<br/>3. else least violation" --> H["Heater power"]
+    AR --> L[("Decision log")]
+    H --> R["RC room model"] --> S
+```
+
 ## Arbitration rule
 
 The arbiter is lexicographic: comfort is checked first, cost second.
@@ -77,7 +92,14 @@ Tested with Python 3.9, numpy 1.21 and matplotlib 3.5.
 | Dynamic | Thermostat | 162.11 | 22.08 | 0.00 | |
 | Dynamic | Multi-agent | 159.61 | 21.00 | 0.00 | 12 |
 
-![Price, indoor temperature and heater power for both controllers under constant and dynamic prices](results/figure.png)
+![Price, indoor temperature, heater power and arbiter decisions for both controllers under constant and dynamic prices](results/figure.png)
+
+The bottom panel shows, for every step of the multi-agent run, how the arbiter decided:
+- the agents agreed;
+- the energy proposal was chosen as cheaper;
+- the comfort proposal was chosen as cheaper or on a tie;
+- the comfort agent overrode an infeasible energy proposal;
+- no proposal was feasible.
 
 - **Constant price:** the multi-agent controller costs 2.7% less than the thermostat. With no peaks, the energy agent only coasts. The arbiter accepts this because it is cheaper over the horizon, so the room is held at the 20 °C floor instead of 20.5 °C. The saving here comes entirely from lower total energy.
 - **Dynamic price:** the multi-agent controller costs 4.9% less, using 1.5% less energy.
