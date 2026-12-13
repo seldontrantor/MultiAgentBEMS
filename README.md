@@ -30,7 +30,7 @@ It is a small, reproducible experiment, not an optimisation or learning method. 
 - **Comfort agent:** proposes the power needed to reach the scheduled setpoint at the next step, within the heater limit.
 - **Energy agent:** knows the price schedule and looks 4 h ahead. A step counts as a peak if its price is more than 1.25 × the mean price. It proposes one of three actions:
   - **curtail:** 0 kW during a peak step.
-  - **pre-heat:** heat towards 22.5 °C, below the 23 °C ceiling, when a peak falls within the next 4 h.
+  - **pre-heat:** heat towards 22.5 °C, below the 23 °C ceiling, when a peak step falls inside the 4 h cost horizon (the current step and the next 15).
   - **coast:** otherwise, the minimum power that keeps the next step at the lower bound: 20 °C from the start of warm-up, 18 °C otherwise.
 
 Both agents are rule-based.
@@ -58,7 +58,7 @@ The arbiter is lexicographic: comfort is checked first, cost second.
 2. **Cost.** Among feasible proposals, choose the lowest predicted cost over the next 4 h, or until the end of the simulation if that comes sooner; the log reason states the duration used. Both candidates are costed the same way: the proposed power for the first step, then the thermostat rule for the remaining steps. Ties go to the comfort proposal.
 3. **Fallback.** If neither proposal is feasible, choose the one with the smaller comfort violation and flag the step as infeasible.
 
-A step is flagged `comfort_override` when the energy proposal was infeasible and the comfort proposal was selected instead.
+A step is flagged `comfort_override` when the comfort proposal was feasible, the energy proposal was not, and the comfort proposal was selected.
 
 ## Baseline and scenarios
 

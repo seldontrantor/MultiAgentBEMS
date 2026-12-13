@@ -56,7 +56,10 @@ def arbitrate(room, inputs, T, k):
     if not feasible:
         chosen = min((comfort, energy), key=lambda p: p.violation)
         rule = "min violation"
-        reason = f"No proposal keeps comfort; {chosen.agent} has the smaller violation ({chosen.violation:.2f} °C)."
+        if abs(comfort.violation - energy.violation) < TOL:
+            reason = f"No proposal keeps comfort; equal violation ({chosen.violation:.2f} °C), comfort kept."
+        else:
+            reason = f"No proposal keeps comfort; {chosen.agent} has the smaller violation ({chosen.violation:.2f} °C)."
     elif abs(comfort.power - energy.power) < TOL:
         chosen, rule = comfort, "agree"
         reason = "Both agents propose the same power."
