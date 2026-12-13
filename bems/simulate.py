@@ -2,6 +2,7 @@ from dataclasses import dataclass, field
 
 import numpy as np
 
+from .agents import arbitrate
 from .model import DT, N_STEPS, T_INITIAL, comfort_violation, thermostat
 
 
@@ -31,6 +32,10 @@ def run_baseline(room, inputs):
     return simulate(room, inputs, lambda T, k: (thermostat(room, inputs, T, k), None))
 
 
+def run_multi_agent(room, inputs):
+    return simulate(room, inputs, lambda T, k: arbitrate(room, inputs, T, k))
+
+
 def metrics(result, inputs):
     # Comfort °C·h samples the temperature at the start of each occupied step.
     occ_violation = sum(comfort_violation(result.T[k], inputs.occupied[k]) for k in range(N_STEPS))
@@ -38,4 +43,6 @@ def metrics(result, inputs):
         "energy_kWh": float(result.P.sum() * DT),
         "cost_eur": float((result.P * inputs.price[:N_STEPS]).sum() * DT),
         "violation_degCh": float(occ_violation * DT),
+        "overrides": sum(r["comfort_override"] for r in result.log),
+        "infeasible": sum(r["infeasible"] for r in result.log),
     }
