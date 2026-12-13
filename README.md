@@ -108,6 +108,8 @@ The bottom panel shows, for every step of the multi-agent run, how the arbiter d
   - **Overrides:** during occupied peaks, curtailment is accepted while the room is above the floor. When curtailing would take it below 20 °C, the comfort agent overrides. This happened 12 times and produces the sawtooth in the figure.
 - **Where the savings come from:** cost differences come from both when the heating happens and how much energy is used in total. The constant scenario is a reference comparison. The gap between the two scenarios also reflects changes in temperature, heat loss and total energy, so it does not isolate the effect of timing.
 
+<sub>Side note: a second baseline holding 20.0 °C would separate savings from shifting heat in time from savings from the lower temperature. It is not included in this prototype.</sub>
+
 ## Decision log
 
 `results/decision_log.csv` has one row per step and scenario for the multi-agent controller. Each row holds:
