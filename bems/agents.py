@@ -65,7 +65,8 @@ def arbitrate(room, inputs, T, k):
         other = comfort if chosen is energy else energy
         rule = "min horizon cost"
         verdict = "ties, so comfort is kept" if chosen.cost >= other.cost - TOL else f"{chosen.agent} is cheaper"
-        reason = (f"Both feasible; over {HORIZON * DT:g} h {verdict} "
+        hours = (min(k + HORIZON, N_STEPS) - k) * DT
+        reason = (f"Both feasible; over {hours:g} h {verdict} "
                   f"(€{chosen.cost:.3f} vs €{other.cost:.3f}).")
     else:
         chosen = feasible[0]

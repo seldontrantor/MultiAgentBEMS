@@ -1,0 +1,385 @@
+scenario,hour,occupied,price,T_out,T_start,comfort_kW,comfort_T_next,comfort_cost,energy_intent,energy_kW,energy_T_next,energy_cost,conflict,rule,selected,action_kW,reason,infeasible,comfort_override,T_end
+constant,0.000,False,0.139,0.172,18.000,3.566,18.000,2.077,coast,3.566,18.000,2.077,,agree,comfort,3.566,Both agents propose the same power.,False,False,18.000
+constant,0.250,False,0.139,-0.007,18.000,3.601,18.000,2.231,coast,3.601,18.000,2.231,,agree,comfort,3.601,Both agents propose the same power.,False,False,18.000
+constant,0.500,False,0.139,-0.173,18.000,3.635,18.000,2.384,coast,3.635,18.000,2.384,,agree,comfort,3.635,Both agents propose the same power.,False,False,18.000
+constant,0.750,False,0.139,-0.326,18.000,3.665,18.000,2.536,coast,3.665,18.000,2.536,,agree,comfort,3.665,Both agents propose the same power.,False,False,18.000
+constant,1.000,False,0.139,-0.464,18.000,3.693,18.000,2.687,coast,3.693,18.000,2.687,,agree,comfort,3.693,Both agents propose the same power.,False,False,18.000
+constant,1.250,False,0.139,-0.587,18.000,3.717,18.000,2.837,coast,3.717,18.000,2.837,,agree,comfort,3.717,Both agents propose the same power.,False,False,18.000
+constant,1.500,False,0.139,-0.696,18.000,3.739,18.000,2.986,coast,3.739,18.000,2.986,,agree,comfort,3.739,Both agents propose the same power.,False,False,18.000
+constant,1.750,False,0.139,-0.788,18.000,3.758,18.000,3.134,coast,3.758,18.000,3.134,,agree,comfort,3.758,Both agents propose the same power.,False,False,18.000
+constant,2.000,False,0.139,-0.864,18.000,3.773,18.000,3.203,coast,3.773,18.000,3.203,,agree,comfort,3.773,Both agents propose the same power.,False,False,18.000
+constant,2.250,False,0.139,-0.923,18.000,3.785,18.000,3.213,coast,3.785,18.000,3.213,,agree,comfort,3.785,Both agents propose the same power.,False,False,18.000
+constant,2.500,False,0.139,-0.966,18.000,3.793,18.000,3.222,coast,3.793,18.000,3.222,,agree,comfort,3.793,Both agents propose the same power.,False,False,18.000
+constant,2.750,False,0.139,-0.991,18.000,3.798,18.000,3.229,coast,3.798,18.000,3.229,,agree,comfort,3.798,Both agents propose the same power.,False,False,18.000
+constant,3.000,False,0.139,-1.000,18.000,3.800,18.000,3.234,coast,3.800,18.000,3.234,,agree,comfort,3.800,Both agents propose the same power.,False,False,18.000
+constant,3.250,False,0.139,-0.991,18.000,3.798,18.000,3.237,coast,3.798,18.000,3.237,,agree,comfort,3.798,Both agents propose the same power.,False,False,18.000
+constant,3.500,False,0.139,-0.966,18.000,3.793,18.000,3.239,coast,3.793,18.000,3.239,,agree,comfort,3.793,Both agents propose the same power.,False,False,18.000
+constant,3.750,False,0.139,-0.923,18.000,3.785,18.000,3.240,coast,3.785,18.000,3.240,,agree,comfort,3.785,Both agents propose the same power.,False,False,18.000
+constant,4.000,False,0.139,-0.864,18.000,8.000,18.349,3.239,coast,8.000,18.349,3.239,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.349
+constant,4.250,False,0.139,-0.788,18.349,8.000,18.694,3.089,coast,8.000,18.694,3.089,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.694
+constant,4.500,False,0.139,-0.696,18.694,8.000,19.035,2.938,coast,8.000,19.035,2.938,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.035
+constant,4.750,False,0.139,-0.587,19.035,8.000,19.372,2.785,coast,8.000,19.372,2.785,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.372
+constant,5.000,False,0.139,-0.464,19.372,8.000,19.705,2.630,coast,8.000,19.705,2.630,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.705
+constant,5.250,False,0.139,-0.326,19.705,8.000,20.035,2.352,coast,7.576,20.000,2.352,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,7.576,Both feasible; over 4 h energy is cheaper (€2.352 vs €2.352).,False,False,20.000
+constant,5.500,False,0.139,-0.173,20.000,8.000,20.328,2.088,coast,4.035,20.000,2.085,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,4.035,Both feasible; over 4 h energy is cheaper (€2.085 vs €2.088).,False,False,20.000
+constant,5.750,False,0.139,-0.007,20.000,8.000,20.330,1.944,coast,4.001,20.000,1.941,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,4.001,Both feasible; over 4 h energy is cheaper (€1.941 vs €1.944).,False,False,20.000
+constant,6.000,True,0.139,0.172,20.000,8.000,20.333,1.801,coast,3.966,20.000,1.798,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.966,Both feasible; over 4 h energy is cheaper (€1.798 vs €1.801).,False,False,20.000
+constant,6.250,True,0.139,0.363,20.000,8.000,20.337,1.660,coast,3.927,20.000,1.657,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.927,Both feasible; over 4 h energy is cheaper (€1.657 vs €1.660).,False,False,20.000
+constant,6.500,True,0.139,0.565,20.000,8.000,20.340,1.520,coast,3.887,20.000,1.516,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.887,Both feasible; over 4 h energy is cheaper (€1.516 vs €1.520).,False,False,20.000
+constant,6.750,True,0.139,0.778,20.000,8.000,20.343,1.381,coast,3.844,20.000,1.378,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.844,Both feasible; over 4 h energy is cheaper (€1.378 vs €1.381).,False,False,20.000
+constant,7.000,True,0.139,1.000,20.000,8.000,20.347,1.244,coast,3.800,20.000,1.241,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.800,Both feasible; over 4 h energy is cheaper (€1.241 vs €1.244).,False,False,20.000
+constant,7.250,True,0.139,1.231,20.000,8.000,20.351,1.108,coast,3.754,20.000,1.105,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.754,Both feasible; over 4 h energy is cheaper (€1.105 vs €1.108).,False,False,20.000
+constant,7.500,True,0.139,1.469,20.000,8.000,20.355,0.977,coast,3.706,20.000,0.973,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.706,Both feasible; over 4 h energy is cheaper (€0.973 vs €0.977).,False,False,20.000
+constant,7.750,True,0.139,1.714,20.000,8.000,20.359,0.932,coast,3.657,20.000,0.929,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.657,Both feasible; over 4 h energy is cheaper (€0.929 vs €0.932).,False,False,20.000
+constant,8.000,True,0.139,1.965,20.000,8.000,20.363,0.887,coast,3.607,20.000,0.884,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.607,Both feasible; over 4 h energy is cheaper (€0.884 vs €0.887).,False,False,20.000
+constant,8.250,True,0.139,2.220,20.000,8.000,20.367,0.843,coast,3.556,20.000,0.840,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.556,Both feasible; over 4 h energy is cheaper (€0.840 vs €0.843).,False,False,20.000
+constant,8.500,True,0.139,2.478,20.000,8.000,20.372,0.799,coast,3.504,20.000,0.789,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.504,Both feasible; over 4 h energy is cheaper (€0.789 vs €0.799).,False,False,20.000
+constant,8.750,True,0.139,2.738,20.000,8.000,20.376,0.749,coast,3.452,20.000,0.726,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.452,Both feasible; over 4 h energy is cheaper (€0.726 vs €0.749).,False,False,20.000
+constant,9.000,False,0.139,3.000,20.000,0.000,19.719,0.688,coast,0.000,19.719,0.688,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.719
+constant,9.250,False,0.139,3.262,19.719,0.000,19.447,0.768,coast,0.000,19.447,0.768,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.447
+constant,9.500,False,0.139,3.522,19.447,0.000,19.184,0.847,coast,0.000,19.184,0.847,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.184
+constant,9.750,False,0.139,3.780,19.184,0.000,18.929,0.926,coast,0.000,18.929,0.926,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.929
+constant,10.000,False,0.139,4.035,18.929,0.000,18.683,1.004,coast,0.000,18.683,1.004,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.683
+constant,10.250,False,0.139,4.286,18.683,0.000,18.445,1.282,coast,0.000,18.445,1.282,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.445
+constant,10.500,False,0.139,4.531,18.445,0.000,18.215,1.561,coast,0.000,18.215,1.561,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.215
+constant,10.750,False,0.139,4.769,18.215,0.087,18.000,1.839,coast,0.087,18.000,1.839,,agree,comfort,0.087,Both agents propose the same power.,False,False,18.000
+constant,11.000,False,0.139,5.000,18.000,2.600,18.000,2.114,coast,2.600,18.000,2.114,,agree,comfort,2.600,Both agents propose the same power.,False,False,18.000
+constant,11.250,False,0.139,5.222,18.000,2.556,18.000,2.302,coast,2.556,18.000,2.302,,agree,comfort,2.556,Both agents propose the same power.,False,False,18.000
+constant,11.500,False,0.139,5.435,18.000,2.513,18.000,2.384,coast,2.513,18.000,2.384,,agree,comfort,2.513,Both agents propose the same power.,False,False,18.000
+constant,11.750,False,0.139,5.637,18.000,2.473,18.000,2.391,coast,2.473,18.000,2.391,,agree,comfort,2.473,Both agents propose the same power.,False,False,18.000
+constant,12.000,False,0.139,5.828,18.000,2.434,18.000,2.399,coast,2.434,18.000,2.399,,agree,comfort,2.434,Both agents propose the same power.,False,False,18.000
+constant,12.250,False,0.139,6.007,18.000,2.399,18.000,2.409,coast,2.399,18.000,2.409,,agree,comfort,2.399,Both agents propose the same power.,False,False,18.000
+constant,12.500,False,0.139,6.173,18.000,2.365,18.000,2.421,coast,2.365,18.000,2.421,,agree,comfort,2.365,Both agents propose the same power.,False,False,18.000
+constant,12.750,False,0.139,6.326,18.000,2.335,18.000,2.435,coast,2.335,18.000,2.435,,agree,comfort,2.335,Both agents propose the same power.,False,False,18.000
+constant,13.000,False,0.139,6.464,18.000,2.307,18.000,2.451,coast,2.307,18.000,2.451,,agree,comfort,2.307,Both agents propose the same power.,False,False,18.000
+constant,13.250,False,0.139,6.587,18.000,2.283,18.000,2.468,coast,2.283,18.000,2.468,,agree,comfort,2.283,Both agents propose the same power.,False,False,18.000
+constant,13.500,False,0.139,6.696,18.000,2.261,18.000,2.487,coast,2.261,18.000,2.487,,agree,comfort,2.261,Both agents propose the same power.,False,False,18.000
+constant,13.750,False,0.139,6.788,18.000,2.242,18.000,2.508,coast,2.242,18.000,2.508,,agree,comfort,2.242,Both agents propose the same power.,False,False,18.000
+constant,14.000,False,0.139,6.864,18.000,8.000,18.477,2.531,coast,8.000,18.477,2.531,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.477
+constant,14.250,False,0.139,6.923,18.477,8.000,18.947,2.355,coast,8.000,18.947,2.355,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.947
+constant,14.500,False,0.139,6.966,18.947,8.000,19.410,2.180,coast,8.000,19.410,2.180,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.410
+constant,14.750,False,0.139,6.991,19.410,8.000,19.866,2.006,coast,8.000,19.866,2.006,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.866
+constant,15.000,False,0.139,7.000,19.866,8.000,20.315,1.834,coast,4.192,20.000,1.832,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,4.192,Both feasible; over 4 h energy is cheaper (€1.832 vs €1.834).,False,False,20.000
+constant,15.250,False,0.139,6.991,20.000,8.000,20.446,1.794,coast,2.602,20.000,1.790,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.602,Both feasible; over 4 h energy is cheaper (€1.790 vs €1.794).,False,False,20.000
+constant,15.500,False,0.139,6.966,20.000,8.000,20.446,1.809,coast,2.607,20.000,1.806,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.607,Both feasible; over 4 h energy is cheaper (€1.806 vs €1.809).,False,False,20.000
+constant,15.750,False,0.139,6.923,20.000,8.000,20.445,1.826,coast,2.615,20.000,1.823,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.615,Both feasible; over 4 h energy is cheaper (€1.823 vs €1.826).,False,False,20.000
+constant,16.000,True,0.139,6.864,20.000,8.000,20.444,1.845,coast,2.627,20.000,1.841,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.627,Both feasible; over 4 h energy is cheaper (€1.841 vs €1.845).,False,False,20.000
+constant,16.250,True,0.139,6.788,20.000,8.000,20.443,1.864,coast,2.642,20.000,1.861,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.642,Both feasible; over 4 h energy is cheaper (€1.861 vs €1.864).,False,False,20.000
+constant,16.500,True,0.139,6.696,20.000,8.000,20.441,1.885,coast,2.661,20.000,1.882,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.661,Both feasible; over 4 h energy is cheaper (€1.882 vs €1.885).,False,False,20.000
+constant,16.750,True,0.139,6.587,20.000,8.000,20.439,1.907,coast,2.683,20.000,1.904,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.683,Both feasible; over 4 h energy is cheaper (€1.904 vs €1.907).,False,False,20.000
+constant,17.000,True,0.139,6.464,20.000,8.000,20.437,1.930,coast,2.707,20.000,1.927,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.707,Both feasible; over 4 h energy is cheaper (€1.927 vs €1.930).,False,False,20.000
+constant,17.250,True,0.139,6.326,20.000,8.000,20.435,1.954,coast,2.735,20.000,1.951,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.735,Both feasible; over 4 h energy is cheaper (€1.951 vs €1.954).,False,False,20.000
+constant,17.500,True,0.139,6.173,20.000,8.000,20.433,1.979,coast,2.765,20.000,1.976,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.765,Both feasible; over 4 h energy is cheaper (€1.976 vs €1.979).,False,False,20.000
+constant,17.750,True,0.139,6.007,20.000,8.000,20.430,2.005,coast,2.799,20.000,2.002,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.799,Both feasible; over 4 h energy is cheaper (€2.002 vs €2.005).,False,False,20.000
+constant,18.000,True,0.139,5.828,20.000,8.000,20.427,2.031,coast,2.834,20.000,2.028,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.834,Both feasible; over 4 h energy is cheaper (€2.028 vs €2.031).,False,False,20.000
+constant,18.250,True,0.139,5.637,20.000,8.000,20.424,2.058,coast,2.873,20.000,2.055,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.873,Both feasible; over 4 h energy is cheaper (€2.055 vs €2.058).,False,False,20.000
+constant,18.500,True,0.139,5.435,20.000,8.000,20.420,2.086,coast,2.913,20.000,2.082,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.913,Both feasible; over 4 h energy is cheaper (€2.082 vs €2.086).,False,False,20.000
+constant,18.750,True,0.139,5.222,20.000,8.000,20.417,2.113,coast,2.956,20.000,2.110,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.956,Both feasible; over 4 h energy is cheaper (€2.110 vs €2.113).,False,False,20.000
+constant,19.000,True,0.139,5.000,20.000,8.000,20.413,2.141,coast,3.000,20.000,2.137,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.000,Both feasible; over 4 h energy is cheaper (€2.137 vs €2.141).,False,False,20.000
+constant,19.250,True,0.139,4.769,20.000,8.000,20.409,2.033,coast,3.046,20.000,2.029,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.046,Both feasible; over 4 h energy is cheaper (€2.029 vs €2.033).,False,False,20.000
+constant,19.500,True,0.139,4.531,20.000,8.000,20.405,1.923,coast,3.094,20.000,1.920,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.094,Both feasible; over 4 h energy is cheaper (€1.920 vs €1.923).,False,False,20.000
+constant,19.750,True,0.139,4.286,20.000,8.000,20.401,1.812,coast,3.143,20.000,1.809,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.143,Both feasible; over 4 h energy is cheaper (€1.809 vs €1.812).,False,False,20.000
+constant,20.000,True,0.139,4.035,20.000,8.000,20.397,1.699,coast,3.193,20.000,1.696,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.193,Both feasible; over 4 h energy is cheaper (€1.696 vs €1.699).,False,False,20.000
+constant,20.250,True,0.139,3.780,20.000,8.000,20.393,1.585,coast,3.244,20.000,1.581,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.244,Both feasible; over 4 h energy is cheaper (€1.581 vs €1.585).,False,False,20.000
+constant,20.500,True,0.139,3.522,20.000,8.000,20.389,1.468,coast,3.296,20.000,1.465,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.296,Both feasible; over 4 h energy is cheaper (€1.465 vs €1.468).,False,False,20.000
+constant,20.750,True,0.139,3.262,20.000,8.000,20.384,1.350,coast,3.348,20.000,1.347,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.348,Both feasible; over 4 h energy is cheaper (€1.347 vs €1.350).,False,False,20.000
+constant,21.000,True,0.139,3.000,20.000,8.000,20.380,1.240,coast,3.400,20.000,1.237,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.400,Both feasible; over 4 h energy is cheaper (€1.237 vs €1.240).,False,False,20.000
+constant,21.250,True,0.139,2.738,20.000,8.000,20.376,1.247,coast,3.452,20.000,1.244,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.452,Both feasible; over 4 h energy is cheaper (€1.244 vs €1.247).,False,False,20.000
+constant,21.500,True,0.139,2.478,20.000,8.000,20.372,1.253,coast,3.504,20.000,1.249,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.504,Both feasible; over 4 h energy is cheaper (€1.249 vs €1.253).,False,False,20.000
+constant,21.750,True,0.139,2.220,20.000,8.000,20.367,1.258,coast,3.556,20.000,1.254,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.556,Both feasible; over 4 h energy is cheaper (€1.254 vs €1.258).,False,False,20.000
+constant,22.000,True,0.139,1.965,20.000,8.000,20.363,1.261,coast,3.607,20.000,1.258,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.607,Both feasible; over 4 h energy is cheaper (€1.258 vs €1.261).,False,False,20.000
+constant,22.250,True,0.139,1.714,20.000,8.000,20.359,1.263,coast,3.657,20.000,1.260,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.657,Both feasible; over 4 h energy is cheaper (€1.260 vs €1.263).,False,False,20.000
+constant,22.500,True,0.139,1.469,20.000,8.000,20.355,1.264,coast,3.706,20.000,1.254,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.706,Both feasible; over 4 h energy is cheaper (€1.254 vs €1.264).,False,False,20.000
+constant,22.750,True,0.139,1.231,20.000,8.000,20.351,1.257,coast,3.754,20.000,1.240,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.754,Both feasible; over 4 h energy is cheaper (€1.240 vs €1.257).,False,False,20.000
+constant,23.000,False,0.139,1.000,20.000,0.000,19.686,1.241,coast,0.000,19.686,1.241,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.686
+constant,23.250,False,0.139,0.778,19.686,0.000,19.373,1.373,coast,0.000,19.373,1.373,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.373
+constant,23.500,False,0.139,0.565,19.373,0.000,19.063,1.506,coast,0.000,19.063,1.506,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.063
+constant,23.750,False,0.139,0.363,19.063,0.000,18.753,1.637,coast,0.000,18.753,1.637,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.753
+constant,24.000,False,0.139,0.172,18.753,0.000,18.446,1.769,coast,0.000,18.446,1.769,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.446
+constant,24.250,False,0.139,-0.007,18.446,0.000,18.141,2.047,coast,0.000,18.141,2.047,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.141
+constant,24.500,False,0.139,-0.173,18.141,1.953,18.000,2.326,coast,1.953,18.000,2.326,,agree,comfort,1.953,Both agents propose the same power.,False,False,18.000
+constant,24.750,False,0.139,-0.326,18.000,3.665,18.000,2.536,coast,3.665,18.000,2.536,,agree,comfort,3.665,Both agents propose the same power.,False,False,18.000
+constant,25.000,False,0.139,-0.464,18.000,3.693,18.000,2.687,coast,3.693,18.000,2.687,,agree,comfort,3.693,Both agents propose the same power.,False,False,18.000
+constant,25.250,False,0.139,-0.587,18.000,3.717,18.000,2.837,coast,3.717,18.000,2.837,,agree,comfort,3.717,Both agents propose the same power.,False,False,18.000
+constant,25.500,False,0.139,-0.696,18.000,3.739,18.000,2.986,coast,3.739,18.000,2.986,,agree,comfort,3.739,Both agents propose the same power.,False,False,18.000
+constant,25.750,False,0.139,-0.788,18.000,3.758,18.000,3.134,coast,3.758,18.000,3.134,,agree,comfort,3.758,Both agents propose the same power.,False,False,18.000
+constant,26.000,False,0.139,-0.864,18.000,3.773,18.000,3.203,coast,3.773,18.000,3.203,,agree,comfort,3.773,Both agents propose the same power.,False,False,18.000
+constant,26.250,False,0.139,-0.923,18.000,3.785,18.000,3.213,coast,3.785,18.000,3.213,,agree,comfort,3.785,Both agents propose the same power.,False,False,18.000
+constant,26.500,False,0.139,-0.966,18.000,3.793,18.000,3.222,coast,3.793,18.000,3.222,,agree,comfort,3.793,Both agents propose the same power.,False,False,18.000
+constant,26.750,False,0.139,-0.991,18.000,3.798,18.000,3.229,coast,3.798,18.000,3.229,,agree,comfort,3.798,Both agents propose the same power.,False,False,18.000
+constant,27.000,False,0.139,-1.000,18.000,3.800,18.000,3.234,coast,3.800,18.000,3.234,,agree,comfort,3.800,Both agents propose the same power.,False,False,18.000
+constant,27.250,False,0.139,-0.991,18.000,3.798,18.000,3.237,coast,3.798,18.000,3.237,,agree,comfort,3.798,Both agents propose the same power.,False,False,18.000
+constant,27.500,False,0.139,-0.966,18.000,3.793,18.000,3.239,coast,3.793,18.000,3.239,,agree,comfort,3.793,Both agents propose the same power.,False,False,18.000
+constant,27.750,False,0.139,-0.923,18.000,3.785,18.000,3.240,coast,3.785,18.000,3.240,,agree,comfort,3.785,Both agents propose the same power.,False,False,18.000
+constant,28.000,False,0.139,-0.864,18.000,8.000,18.349,3.239,coast,8.000,18.349,3.239,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.349
+constant,28.250,False,0.139,-0.788,18.349,8.000,18.694,3.089,coast,8.000,18.694,3.089,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.694
+constant,28.500,False,0.139,-0.696,18.694,8.000,19.035,2.938,coast,8.000,19.035,2.938,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.035
+constant,28.750,False,0.139,-0.587,19.035,8.000,19.372,2.785,coast,8.000,19.372,2.785,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.372
+constant,29.000,False,0.139,-0.464,19.372,8.000,19.705,2.630,coast,8.000,19.705,2.630,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.705
+constant,29.250,False,0.139,-0.326,19.705,8.000,20.035,2.352,coast,7.576,20.000,2.352,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,7.576,Both feasible; over 4 h energy is cheaper (€2.352 vs €2.352).,False,False,20.000
+constant,29.500,False,0.139,-0.173,20.000,8.000,20.328,2.088,coast,4.035,20.000,2.085,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,4.035,Both feasible; over 4 h energy is cheaper (€2.085 vs €2.088).,False,False,20.000
+constant,29.750,False,0.139,-0.007,20.000,8.000,20.330,1.944,coast,4.001,20.000,1.941,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,4.001,Both feasible; over 4 h energy is cheaper (€1.941 vs €1.944).,False,False,20.000
+constant,30.000,True,0.139,0.172,20.000,8.000,20.333,1.801,coast,3.966,20.000,1.798,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.966,Both feasible; over 4 h energy is cheaper (€1.798 vs €1.801).,False,False,20.000
+constant,30.250,True,0.139,0.363,20.000,8.000,20.337,1.660,coast,3.927,20.000,1.657,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.927,Both feasible; over 4 h energy is cheaper (€1.657 vs €1.660).,False,False,20.000
+constant,30.500,True,0.139,0.565,20.000,8.000,20.340,1.520,coast,3.887,20.000,1.516,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.887,Both feasible; over 4 h energy is cheaper (€1.516 vs €1.520).,False,False,20.000
+constant,30.750,True,0.139,0.778,20.000,8.000,20.343,1.381,coast,3.844,20.000,1.378,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.844,Both feasible; over 4 h energy is cheaper (€1.378 vs €1.381).,False,False,20.000
+constant,31.000,True,0.139,1.000,20.000,8.000,20.347,1.244,coast,3.800,20.000,1.241,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.800,Both feasible; over 4 h energy is cheaper (€1.241 vs €1.244).,False,False,20.000
+constant,31.250,True,0.139,1.231,20.000,8.000,20.351,1.108,coast,3.754,20.000,1.105,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.754,Both feasible; over 4 h energy is cheaper (€1.105 vs €1.108).,False,False,20.000
+constant,31.500,True,0.139,1.469,20.000,8.000,20.355,0.977,coast,3.706,20.000,0.973,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.706,Both feasible; over 4 h energy is cheaper (€0.973 vs €0.977).,False,False,20.000
+constant,31.750,True,0.139,1.714,20.000,8.000,20.359,0.932,coast,3.657,20.000,0.929,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.657,Both feasible; over 4 h energy is cheaper (€0.929 vs €0.932).,False,False,20.000
+constant,32.000,True,0.139,1.965,20.000,8.000,20.363,0.887,coast,3.607,20.000,0.884,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.607,Both feasible; over 4 h energy is cheaper (€0.884 vs €0.887).,False,False,20.000
+constant,32.250,True,0.139,2.220,20.000,8.000,20.367,0.843,coast,3.556,20.000,0.840,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.556,Both feasible; over 4 h energy is cheaper (€0.840 vs €0.843).,False,False,20.000
+constant,32.500,True,0.139,2.478,20.000,8.000,20.372,0.799,coast,3.504,20.000,0.789,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.504,Both feasible; over 4 h energy is cheaper (€0.789 vs €0.799).,False,False,20.000
+constant,32.750,True,0.139,2.738,20.000,8.000,20.376,0.749,coast,3.452,20.000,0.726,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.452,Both feasible; over 4 h energy is cheaper (€0.726 vs €0.749).,False,False,20.000
+constant,33.000,False,0.139,3.000,20.000,0.000,19.719,0.688,coast,0.000,19.719,0.688,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.719
+constant,33.250,False,0.139,3.262,19.719,0.000,19.447,0.768,coast,0.000,19.447,0.768,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.447
+constant,33.500,False,0.139,3.522,19.447,0.000,19.184,0.847,coast,0.000,19.184,0.847,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.184
+constant,33.750,False,0.139,3.780,19.184,0.000,18.929,0.926,coast,0.000,18.929,0.926,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.929
+constant,34.000,False,0.139,4.035,18.929,0.000,18.683,1.004,coast,0.000,18.683,1.004,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.683
+constant,34.250,False,0.139,4.286,18.683,0.000,18.445,1.282,coast,0.000,18.445,1.282,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.445
+constant,34.500,False,0.139,4.531,18.445,0.000,18.215,1.561,coast,0.000,18.215,1.561,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.215
+constant,34.750,False,0.139,4.769,18.215,0.087,18.000,1.839,coast,0.087,18.000,1.839,,agree,comfort,0.087,Both agents propose the same power.,False,False,18.000
+constant,35.000,False,0.139,5.000,18.000,2.600,18.000,2.114,coast,2.600,18.000,2.114,,agree,comfort,2.600,Both agents propose the same power.,False,False,18.000
+constant,35.250,False,0.139,5.222,18.000,2.556,18.000,2.302,coast,2.556,18.000,2.302,,agree,comfort,2.556,Both agents propose the same power.,False,False,18.000
+constant,35.500,False,0.139,5.435,18.000,2.513,18.000,2.384,coast,2.513,18.000,2.384,,agree,comfort,2.513,Both agents propose the same power.,False,False,18.000
+constant,35.750,False,0.139,5.637,18.000,2.473,18.000,2.391,coast,2.473,18.000,2.391,,agree,comfort,2.473,Both agents propose the same power.,False,False,18.000
+constant,36.000,False,0.139,5.828,18.000,2.434,18.000,2.399,coast,2.434,18.000,2.399,,agree,comfort,2.434,Both agents propose the same power.,False,False,18.000
+constant,36.250,False,0.139,6.007,18.000,2.399,18.000,2.409,coast,2.399,18.000,2.409,,agree,comfort,2.399,Both agents propose the same power.,False,False,18.000
+constant,36.500,False,0.139,6.173,18.000,2.365,18.000,2.421,coast,2.365,18.000,2.421,,agree,comfort,2.365,Both agents propose the same power.,False,False,18.000
+constant,36.750,False,0.139,6.326,18.000,2.335,18.000,2.435,coast,2.335,18.000,2.435,,agree,comfort,2.335,Both agents propose the same power.,False,False,18.000
+constant,37.000,False,0.139,6.464,18.000,2.307,18.000,2.451,coast,2.307,18.000,2.451,,agree,comfort,2.307,Both agents propose the same power.,False,False,18.000
+constant,37.250,False,0.139,6.587,18.000,2.283,18.000,2.468,coast,2.283,18.000,2.468,,agree,comfort,2.283,Both agents propose the same power.,False,False,18.000
+constant,37.500,False,0.139,6.696,18.000,2.261,18.000,2.487,coast,2.261,18.000,2.487,,agree,comfort,2.261,Both agents propose the same power.,False,False,18.000
+constant,37.750,False,0.139,6.788,18.000,2.242,18.000,2.508,coast,2.242,18.000,2.508,,agree,comfort,2.242,Both agents propose the same power.,False,False,18.000
+constant,38.000,False,0.139,6.864,18.000,8.000,18.477,2.531,coast,8.000,18.477,2.531,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.477
+constant,38.250,False,0.139,6.923,18.477,8.000,18.947,2.355,coast,8.000,18.947,2.355,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.947
+constant,38.500,False,0.139,6.966,18.947,8.000,19.410,2.180,coast,8.000,19.410,2.180,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.410
+constant,38.750,False,0.139,6.991,19.410,8.000,19.866,2.006,coast,8.000,19.866,2.006,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.866
+constant,39.000,False,0.139,7.000,19.866,8.000,20.315,1.834,coast,4.192,20.000,1.832,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,4.192,Both feasible; over 4 h energy is cheaper (€1.832 vs €1.834).,False,False,20.000
+constant,39.250,False,0.139,6.991,20.000,8.000,20.446,1.794,coast,2.602,20.000,1.790,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.602,Both feasible; over 4 h energy is cheaper (€1.790 vs €1.794).,False,False,20.000
+constant,39.500,False,0.139,6.966,20.000,8.000,20.446,1.809,coast,2.607,20.000,1.806,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.607,Both feasible; over 4 h energy is cheaper (€1.806 vs €1.809).,False,False,20.000
+constant,39.750,False,0.139,6.923,20.000,8.000,20.445,1.826,coast,2.615,20.000,1.823,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.615,Both feasible; over 4 h energy is cheaper (€1.823 vs €1.826).,False,False,20.000
+constant,40.000,True,0.139,6.864,20.000,8.000,20.444,1.845,coast,2.627,20.000,1.841,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.627,Both feasible; over 4 h energy is cheaper (€1.841 vs €1.845).,False,False,20.000
+constant,40.250,True,0.139,6.788,20.000,8.000,20.443,1.864,coast,2.642,20.000,1.861,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.642,Both feasible; over 4 h energy is cheaper (€1.861 vs €1.864).,False,False,20.000
+constant,40.500,True,0.139,6.696,20.000,8.000,20.441,1.885,coast,2.661,20.000,1.882,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.661,Both feasible; over 4 h energy is cheaper (€1.882 vs €1.885).,False,False,20.000
+constant,40.750,True,0.139,6.587,20.000,8.000,20.439,1.907,coast,2.683,20.000,1.904,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.683,Both feasible; over 4 h energy is cheaper (€1.904 vs €1.907).,False,False,20.000
+constant,41.000,True,0.139,6.464,20.000,8.000,20.437,1.930,coast,2.707,20.000,1.927,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.707,Both feasible; over 4 h energy is cheaper (€1.927 vs €1.930).,False,False,20.000
+constant,41.250,True,0.139,6.326,20.000,8.000,20.435,1.954,coast,2.735,20.000,1.951,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.735,Both feasible; over 4 h energy is cheaper (€1.951 vs €1.954).,False,False,20.000
+constant,41.500,True,0.139,6.173,20.000,8.000,20.433,1.979,coast,2.765,20.000,1.976,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.765,Both feasible; over 4 h energy is cheaper (€1.976 vs €1.979).,False,False,20.000
+constant,41.750,True,0.139,6.007,20.000,8.000,20.430,2.005,coast,2.799,20.000,2.002,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.799,Both feasible; over 4 h energy is cheaper (€2.002 vs €2.005).,False,False,20.000
+constant,42.000,True,0.139,5.828,20.000,8.000,20.427,2.031,coast,2.834,20.000,2.028,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.834,Both feasible; over 4 h energy is cheaper (€2.028 vs €2.031).,False,False,20.000
+constant,42.250,True,0.139,5.637,20.000,8.000,20.424,2.058,coast,2.873,20.000,2.055,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.873,Both feasible; over 4 h energy is cheaper (€2.055 vs €2.058).,False,False,20.000
+constant,42.500,True,0.139,5.435,20.000,8.000,20.420,2.086,coast,2.913,20.000,2.082,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.913,Both feasible; over 4 h energy is cheaper (€2.082 vs €2.086).,False,False,20.000
+constant,42.750,True,0.139,5.222,20.000,8.000,20.417,2.113,coast,2.956,20.000,2.110,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,2.956,Both feasible; over 4 h energy is cheaper (€2.110 vs €2.113).,False,False,20.000
+constant,43.000,True,0.139,5.000,20.000,8.000,20.413,2.141,coast,3.000,20.000,2.137,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.000,Both feasible; over 4 h energy is cheaper (€2.137 vs €2.141).,False,False,20.000
+constant,43.250,True,0.139,4.769,20.000,8.000,20.409,2.033,coast,3.046,20.000,2.029,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.046,Both feasible; over 4 h energy is cheaper (€2.029 vs €2.033).,False,False,20.000
+constant,43.500,True,0.139,4.531,20.000,8.000,20.405,1.923,coast,3.094,20.000,1.920,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.094,Both feasible; over 4 h energy is cheaper (€1.920 vs €1.923).,False,False,20.000
+constant,43.750,True,0.139,4.286,20.000,8.000,20.401,1.812,coast,3.143,20.000,1.809,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.143,Both feasible; over 4 h energy is cheaper (€1.809 vs €1.812).,False,False,20.000
+constant,44.000,True,0.139,4.035,20.000,8.000,20.397,1.699,coast,3.193,20.000,1.696,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.193,Both feasible; over 4 h energy is cheaper (€1.696 vs €1.699).,False,False,20.000
+constant,44.250,True,0.139,3.780,20.000,8.000,20.393,1.585,coast,3.244,20.000,1.581,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.244,Both feasible; over 3.75 h energy is cheaper (€1.581 vs €1.585).,False,False,20.000
+constant,44.500,True,0.139,3.522,20.000,8.000,20.389,1.468,coast,3.296,20.000,1.465,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.296,Both feasible; over 3.5 h energy is cheaper (€1.465 vs €1.468).,False,False,20.000
+constant,44.750,True,0.139,3.262,20.000,8.000,20.384,1.350,coast,3.348,20.000,1.347,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.348,Both feasible; over 3.25 h energy is cheaper (€1.347 vs €1.350).,False,False,20.000
+constant,45.000,True,0.139,3.000,20.000,8.000,20.380,1.230,coast,3.400,20.000,1.227,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.400,Both feasible; over 3 h energy is cheaper (€1.227 vs €1.230).,False,False,20.000
+constant,45.250,True,0.139,2.738,20.000,8.000,20.376,1.109,coast,3.452,20.000,1.105,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.452,Both feasible; over 2.75 h energy is cheaper (€1.105 vs €1.109).,False,False,20.000
+constant,45.500,True,0.139,2.478,20.000,8.000,20.372,0.985,coast,3.504,20.000,0.981,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.504,Both feasible; over 2.5 h energy is cheaper (€0.981 vs €0.985).,False,False,20.000
+constant,45.750,True,0.139,2.220,20.000,8.000,20.367,0.859,coast,3.556,20.000,0.856,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.556,Both feasible; over 2.25 h energy is cheaper (€0.856 vs €0.859).,False,False,20.000
+constant,46.000,True,0.139,1.965,20.000,8.000,20.363,0.732,coast,3.607,20.000,0.729,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.607,Both feasible; over 2 h energy is cheaper (€0.729 vs €0.732).,False,False,20.000
+constant,46.250,True,0.139,1.714,20.000,8.000,20.359,0.603,coast,3.657,20.000,0.600,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.657,Both feasible; over 1.75 h energy is cheaper (€0.600 vs €0.603).,False,False,20.000
+constant,46.500,True,0.139,1.469,20.000,8.000,20.355,0.473,coast,3.706,20.000,0.407,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.706,Both feasible; over 1.5 h energy is cheaper (€0.407 vs €0.473).,False,False,20.000
+constant,46.750,True,0.139,1.231,20.000,8.000,20.351,0.278,coast,3.754,20.000,0.131,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.754,Both feasible; over 1.25 h energy is cheaper (€0.131 vs €0.278).,False,False,20.000
+constant,47.000,False,0.139,1.000,20.000,0.000,19.686,0.000,coast,0.000,19.686,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.686
+constant,47.250,False,0.139,0.778,19.686,0.000,19.373,0.000,coast,0.000,19.373,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.373
+constant,47.500,False,0.139,0.565,19.373,0.000,19.063,0.000,coast,0.000,19.063,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.063
+constant,47.750,False,0.139,0.363,19.063,0.000,18.753,0.000,coast,0.000,18.753,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.753
+dynamic,0.000,False,0.100,0.172,18.000,3.566,18.000,1.492,coast,3.566,18.000,1.492,,agree,comfort,3.566,Both agents propose the same power.,False,False,18.000
+dynamic,0.250,False,0.100,-0.007,18.000,3.601,18.000,1.603,coast,3.601,18.000,1.603,,agree,comfort,3.601,Both agents propose the same power.,False,False,18.000
+dynamic,0.500,False,0.100,-0.173,18.000,3.635,18.000,1.713,coast,3.635,18.000,1.713,,agree,comfort,3.635,Both agents propose the same power.,False,False,18.000
+dynamic,0.750,False,0.100,-0.326,18.000,3.665,18.000,1.822,coast,3.665,18.000,1.822,,agree,comfort,3.665,Both agents propose the same power.,False,False,18.000
+dynamic,1.000,False,0.100,-0.464,18.000,3.693,18.000,1.931,coast,3.693,18.000,1.931,,agree,comfort,3.693,Both agents propose the same power.,False,False,18.000
+dynamic,1.250,False,0.100,-0.587,18.000,3.717,18.000,2.038,coast,3.717,18.000,2.038,,agree,comfort,3.717,Both agents propose the same power.,False,False,18.000
+dynamic,1.500,False,0.100,-0.696,18.000,3.739,18.000,2.146,coast,3.739,18.000,2.146,,agree,comfort,3.739,Both agents propose the same power.,False,False,18.000
+dynamic,1.750,False,0.100,-0.788,18.000,3.758,18.000,2.252,coast,3.758,18.000,2.252,,agree,comfort,3.758,Both agents propose the same power.,False,False,18.000
+dynamic,2.000,False,0.100,-0.864,18.000,3.773,18.000,2.302,coast,3.773,18.000,2.302,,agree,comfort,3.773,Both agents propose the same power.,False,False,18.000
+dynamic,2.250,False,0.100,-0.923,18.000,3.785,18.000,2.350,coast,3.785,18.000,2.350,,agree,comfort,3.785,Both agents propose the same power.,False,False,18.000
+dynamic,2.500,False,0.100,-0.966,18.000,3.793,18.000,2.396,coast,3.793,18.000,2.396,,agree,comfort,3.793,Both agents propose the same power.,False,False,18.000
+dynamic,2.750,False,0.100,-0.991,18.000,3.798,18.000,2.441,coast,3.798,18.000,2.441,,agree,comfort,3.798,Both agents propose the same power.,False,False,18.000
+dynamic,3.000,False,0.100,-1.000,18.000,3.800,18.000,2.484,coast,3.800,18.000,2.484,,agree,comfort,3.800,Both agents propose the same power.,False,False,18.000
+dynamic,3.250,False,0.100,-0.991,18.000,3.798,18.000,2.584,preheat,8.000,18.347,2.586,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.798,Both feasible; over 4 h comfort is cheaper (€2.584 vs €2.586).,False,False,18.000
+dynamic,3.500,False,0.100,-0.966,18.000,3.793,18.000,2.682,preheat,8.000,18.348,2.684,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.793,Both feasible; over 4 h comfort is cheaper (€2.682 vs €2.684).,False,False,18.000
+dynamic,3.750,False,0.100,-0.923,18.000,3.785,18.000,2.777,preheat,8.000,18.348,2.789,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.785,Both feasible; over 4 h comfort is cheaper (€2.777 vs €2.789).,False,False,18.000
+dynamic,4.000,False,0.100,-0.864,18.000,8.000,18.349,2.870,preheat,8.000,18.349,2.870,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.349
+dynamic,4.250,False,0.100,-0.788,18.349,8.000,18.694,2.856,preheat,8.000,18.694,2.856,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.694
+dynamic,4.500,False,0.100,-0.696,18.694,8.000,19.035,2.838,preheat,8.000,19.035,2.838,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.035
+dynamic,4.750,False,0.100,-0.587,19.035,8.000,19.372,2.819,preheat,8.000,19.372,2.819,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.372
+dynamic,5.000,False,0.100,-0.464,19.372,8.000,19.705,2.796,preheat,8.000,19.705,2.796,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.705
+dynamic,5.250,False,0.100,-0.326,19.705,8.000,20.035,2.596,preheat,8.000,20.035,2.596,,agree,comfort,8.000,Both agents propose the same power.,False,False,20.035
+dynamic,5.500,False,0.100,-0.173,20.035,8.000,20.362,2.396,preheat,8.000,20.362,2.396,,agree,comfort,8.000,Both agents propose the same power.,False,False,20.362
+dynamic,5.750,False,0.100,-0.007,20.362,5.742,20.500,2.196,preheat,8.000,20.687,2.175,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€2.175 vs €2.196).,False,False,20.687
+dynamic,6.000,True,0.140,0.172,20.687,1.845,20.500,1.975,preheat,8.000,21.009,1.980,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,1.845,Both feasible; over 4 h comfort is cheaper (€1.975 vs €1.980).,False,False,20.500
+dynamic,6.250,True,0.140,0.363,20.500,4.027,20.500,1.910,preheat,8.000,20.828,1.913,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,4.027,Both feasible; over 4 h comfort is cheaper (€1.910 vs €1.913).,False,False,20.500
+dynamic,6.500,True,0.140,0.565,20.500,3.987,20.500,1.769,preheat,8.000,20.832,1.772,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.987,Both feasible; over 4 h comfort is cheaper (€1.769 vs €1.772).,False,False,20.500
+dynamic,6.750,True,0.140,0.778,20.500,3.944,20.500,1.630,preheat,8.000,20.835,1.572,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€1.572 vs €1.630).,False,False,20.835
+dynamic,7.000,True,0.200,1.000,20.835,0.000,20.507,1.292,curtail,0.000,20.507,1.292,,agree,comfort,0.000,Both agents propose the same power.,False,False,20.507
+dynamic,7.250,True,0.200,1.231,20.507,3.767,20.500,1.292,curtail,0.000,20.189,1.289,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.289 vs €1.292).,False,False,20.189
+dynamic,7.500,True,0.200,1.469,20.189,7.511,20.500,1.292,curtail,0.000,19.879,1.283,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.511,"Energy proposal would reach 19.88 °C, outside the comfort band.",False,True,20.500
+dynamic,7.750,True,0.200,1.714,20.500,3.757,20.500,1.004,curtail,0.000,20.189,1.001,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.001 vs €1.004).,False,False,20.189
+dynamic,8.000,True,0.200,1.965,20.189,7.402,20.500,1.088,curtail,0.000,19.888,1.079,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.402,"Energy proposal would reach 19.89 °C, outside the comfort band.",False,True,20.500
+dynamic,8.250,True,0.200,2.220,20.500,3.656,20.500,0.803,curtail,0.000,20.198,0.800,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€0.800 vs €0.803).,False,False,20.198
+dynamic,8.500,True,0.200,2.478,20.198,7.200,20.500,0.884,curtail,0.000,19.905,0.824,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.200,"Energy proposal would reach 19.90 °C, outside the comfort band.",False,True,20.500
+dynamic,8.750,True,0.200,2.738,20.500,3.552,20.500,0.607,curtail,0.000,20.206,0.535,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€0.535 vs €0.607).,False,False,20.206
+dynamic,9.000,False,0.140,3.000,20.206,0.000,19.922,0.616,coast,0.000,19.922,0.616,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.922
+dynamic,9.250,False,0.140,3.262,19.922,0.000,19.647,0.697,coast,0.000,19.647,0.697,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.647
+dynamic,9.500,False,0.140,3.522,19.647,0.000,19.380,0.777,coast,0.000,19.380,0.777,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.380
+dynamic,9.750,False,0.140,3.780,19.380,0.000,19.122,0.856,coast,0.000,19.122,0.856,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.122
+dynamic,10.000,False,0.140,4.035,19.122,0.000,18.873,0.935,coast,0.000,18.873,0.935,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.873
+dynamic,10.250,False,0.140,4.286,18.873,0.000,18.632,1.215,coast,0.000,18.632,1.215,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.632
+dynamic,10.500,False,0.140,4.531,18.632,0.000,18.399,1.495,coast,0.000,18.399,1.495,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.399
+dynamic,10.750,False,0.140,4.769,18.399,0.000,18.173,1.775,coast,0.000,18.173,1.775,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.173
+dynamic,11.000,False,0.140,5.000,18.173,0.536,18.000,2.055,coast,0.536,18.000,2.055,,agree,comfort,0.536,Both agents propose the same power.,False,False,18.000
+dynamic,11.250,False,0.140,5.222,18.000,2.556,18.000,2.316,coast,2.556,18.000,2.316,,agree,comfort,2.556,Both agents propose the same power.,False,False,18.000
+dynamic,11.500,False,0.140,5.435,18.000,2.513,18.000,2.398,coast,2.513,18.000,2.398,,agree,comfort,2.513,Both agents propose the same power.,False,False,18.000
+dynamic,11.750,False,0.140,5.637,18.000,2.473,18.000,2.405,coast,2.473,18.000,2.405,,agree,comfort,2.473,Both agents propose the same power.,False,False,18.000
+dynamic,12.000,False,0.140,5.828,18.000,2.434,18.000,2.413,coast,2.434,18.000,2.413,,agree,comfort,2.434,Both agents propose the same power.,False,False,18.000
+dynamic,12.250,False,0.140,6.007,18.000,2.399,18.000,2.424,coast,2.399,18.000,2.424,,agree,comfort,2.399,Both agents propose the same power.,False,False,18.000
+dynamic,12.500,False,0.140,6.173,18.000,2.365,18.000,2.436,coast,2.365,18.000,2.436,,agree,comfort,2.365,Both agents propose the same power.,False,False,18.000
+dynamic,12.750,False,0.140,6.326,18.000,2.335,18.000,2.450,coast,2.335,18.000,2.450,,agree,comfort,2.335,Both agents propose the same power.,False,False,18.000
+dynamic,13.000,False,0.140,6.464,18.000,2.307,18.000,2.465,coast,2.307,18.000,2.465,,agree,comfort,2.307,Both agents propose the same power.,False,False,18.000
+dynamic,13.250,False,0.140,6.587,18.000,2.283,18.000,2.525,preheat,8.000,18.473,2.534,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.283,Both feasible; over 4 h comfort is cheaper (€2.525 vs €2.534).,False,False,18.000
+dynamic,13.500,False,0.140,6.696,18.000,2.261,18.000,2.587,preheat,8.000,18.474,2.601,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.261,Both feasible; over 4 h comfort is cheaper (€2.587 vs €2.601).,False,False,18.000
+dynamic,13.750,False,0.140,6.788,18.000,2.242,18.000,2.651,preheat,8.000,18.476,2.668,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.242,Both feasible; over 4 h comfort is cheaper (€2.651 vs €2.668).,False,False,18.000
+dynamic,14.000,False,0.140,6.864,18.000,8.000,18.477,2.717,preheat,8.000,18.477,2.717,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.477
+dynamic,14.250,False,0.140,6.923,18.477,8.000,18.947,2.584,preheat,8.000,18.947,2.584,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.947
+dynamic,14.500,False,0.140,6.966,18.947,8.000,19.410,2.453,preheat,8.000,19.410,2.453,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.410
+dynamic,14.750,False,0.140,6.991,19.410,8.000,19.866,2.323,preheat,8.000,19.866,2.323,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.866
+dynamic,15.000,False,0.140,7.000,19.866,8.000,20.315,2.196,preheat,8.000,20.315,2.196,,agree,comfort,8.000,Both agents propose the same power.,False,False,20.315
+dynamic,15.250,False,0.140,6.991,20.315,4.907,20.500,2.071,preheat,8.000,20.756,2.073,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,4.907,Both feasible; over 4 h comfort is cheaper (€2.071 vs €2.073).,False,False,20.500
+dynamic,15.500,False,0.140,6.966,20.500,2.707,20.500,2.057,preheat,8.000,20.937,2.061,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.707,Both feasible; over 4 h comfort is cheaper (€2.057 vs €2.061).,False,False,20.500
+dynamic,15.750,False,0.140,6.923,20.500,2.715,20.500,2.122,preheat,8.000,20.937,2.126,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.715,Both feasible; over 4 h comfort is cheaper (€2.122 vs €2.126).,False,False,20.500
+dynamic,16.000,True,0.140,6.864,20.500,2.727,20.500,2.189,preheat,8.000,20.936,2.193,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.727,Both feasible; over 4 h comfort is cheaper (€2.189 vs €2.193).,False,False,20.500
+dynamic,16.250,True,0.140,6.788,20.500,2.742,20.500,2.208,preheat,8.000,20.934,2.213,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.742,Both feasible; over 4 h comfort is cheaper (€2.208 vs €2.213).,False,False,20.500
+dynamic,16.500,True,0.140,6.696,20.500,2.761,20.500,2.230,preheat,8.000,20.933,2.199,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€2.199 vs €2.230).,False,False,20.933
+dynamic,16.750,True,0.140,6.587,20.933,0.000,20.696,2.038,preheat,8.000,21.357,1.935,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€1.935 vs €2.038).,False,False,21.357
+dynamic,17.000,True,0.200,6.464,21.357,0.000,21.111,1.776,curtail,0.000,21.111,1.776,,agree,comfort,0.000,Both agents propose the same power.,False,False,21.111
+dynamic,17.250,True,0.200,6.326,21.111,0.000,20.866,1.899,curtail,0.000,20.866,1.899,,agree,comfort,0.000,Both agents propose the same power.,False,False,20.866
+dynamic,17.500,True,0.200,6.173,20.866,0.000,20.624,2.023,curtail,0.000,20.624,2.023,,agree,comfort,0.000,Both agents propose the same power.,False,False,20.624
+dynamic,17.750,True,0.200,6.007,20.624,1.427,20.500,2.149,curtail,0.000,20.382,2.148,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.148 vs €2.149).,False,False,20.382
+dynamic,18.000,True,0.200,5.828,20.382,4.338,20.500,2.276,curtail,0.000,20.141,2.272,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.272 vs €2.276).,False,False,20.141
+dynamic,18.250,True,0.200,5.637,20.141,7.239,20.500,2.365,curtail,0.000,19.902,2.357,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.239,"Energy proposal would reach 19.90 °C, outside the comfort band.",False,True,20.500
+dynamic,18.500,True,0.200,5.435,20.500,3.013,20.500,2.097,curtail,0.000,20.251,2.094,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.094 vs €2.097).,False,False,20.251
+dynamic,18.750,True,0.200,5.222,20.251,6.019,20.500,2.190,curtail,0.000,20.003,2.184,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.184 vs €2.190).,False,False,20.003
+dynamic,19.000,True,0.200,5.000,20.003,8.000,20.416,2.280,curtail,0.000,19.755,2.270,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,8.000,"Energy proposal would reach 19.75 °C, outside the comfort band.",False,True,20.416
+dynamic,19.250,True,0.200,4.769,20.416,4.149,20.500,1.880,curtail,0.000,20.157,1.877,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.877 vs €1.880).,False,False,20.157
+dynamic,19.500,True,0.200,4.531,20.157,7.274,20.500,1.877,curtail,0.000,19.899,1.833,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.274,"Energy proposal would reach 19.90 °C, outside the comfort band.",False,True,20.500
+dynamic,19.750,True,0.200,4.286,20.500,3.243,20.500,1.513,curtail,0.000,20.232,1.462,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.462 vs €1.513).,False,False,20.232
+dynamic,20.000,True,0.140,4.035,20.232,6.482,20.500,1.462,coast,0.432,20.000,1.458,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,0.432,Both feasible; over 4 h energy is cheaper (€1.458 vs €1.462).,False,False,20.000
+dynamic,20.250,True,0.140,3.780,20.000,8.000,20.393,1.443,coast,3.244,20.000,1.440,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.244,Both feasible; over 4 h energy is cheaper (€1.440 vs €1.443).,False,False,20.000
+dynamic,20.500,True,0.140,3.522,20.000,8.000,20.389,1.326,coast,3.296,20.000,1.323,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.296,Both feasible; over 4 h energy is cheaper (€1.323 vs €1.326).,False,False,20.000
+dynamic,20.750,True,0.140,3.262,20.000,8.000,20.384,1.207,coast,3.348,20.000,1.204,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.348,Both feasible; over 4 h energy is cheaper (€1.204 vs €1.207).,False,False,20.000
+dynamic,21.000,True,0.140,3.000,20.000,8.000,20.380,1.094,coast,3.400,20.000,1.090,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.400,Both feasible; over 4 h energy is cheaper (€1.090 vs €1.094).,False,False,20.000
+dynamic,21.250,True,0.140,2.738,20.000,8.000,20.376,1.064,coast,3.452,20.000,1.060,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.452,Both feasible; over 4 h energy is cheaper (€1.060 vs €1.064).,False,False,20.000
+dynamic,21.500,True,0.140,2.478,20.000,8.000,20.372,1.032,coast,3.504,20.000,1.013,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.504,Both feasible; over 4 h energy is cheaper (€1.013 vs €1.032).,False,False,20.000
+dynamic,21.750,True,0.140,2.220,20.000,8.000,20.367,0.984,coast,3.556,20.000,0.937,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.556,Both feasible; over 4 h energy is cheaper (€0.937 vs €0.984).,False,False,20.000
+dynamic,22.000,True,0.100,1.965,20.000,8.000,20.363,0.906,coast,3.607,20.000,0.904,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.607,Both feasible; over 4 h energy is cheaper (€0.904 vs €0.906).,False,False,20.000
+dynamic,22.250,True,0.100,1.714,20.000,8.000,20.359,0.908,coast,3.657,20.000,0.905,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.657,Both feasible; over 4 h energy is cheaper (€0.905 vs €0.908).,False,False,20.000
+dynamic,22.500,True,0.100,1.469,20.000,8.000,20.355,0.908,coast,3.706,20.000,0.901,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.706,Both feasible; over 4 h energy is cheaper (€0.901 vs €0.908).,False,False,20.000
+dynamic,22.750,True,0.100,1.231,20.000,8.000,20.351,0.903,coast,3.754,20.000,0.891,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.754,Both feasible; over 4 h energy is cheaper (€0.891 vs €0.903).,False,False,20.000
+dynamic,23.000,False,0.100,1.000,20.000,0.000,19.686,0.892,coast,0.000,19.686,0.892,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.686
+dynamic,23.250,False,0.100,0.778,19.686,0.000,19.373,0.987,coast,0.000,19.373,0.987,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.373
+dynamic,23.500,False,0.100,0.565,19.373,0.000,19.063,1.082,coast,0.000,19.063,1.082,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.063
+dynamic,23.750,False,0.100,0.363,19.063,0.000,18.753,1.177,coast,0.000,18.753,1.177,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.753
+dynamic,24.000,False,0.100,0.172,18.753,0.000,18.446,1.271,coast,0.000,18.446,1.271,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.446
+dynamic,24.250,False,0.100,-0.007,18.446,0.000,18.141,1.471,coast,0.000,18.141,1.471,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.141
+dynamic,24.500,False,0.100,-0.173,18.141,1.953,18.000,1.671,coast,1.953,18.000,1.671,,agree,comfort,1.953,Both agents propose the same power.,False,False,18.000
+dynamic,24.750,False,0.100,-0.326,18.000,3.665,18.000,1.822,coast,3.665,18.000,1.822,,agree,comfort,3.665,Both agents propose the same power.,False,False,18.000
+dynamic,25.000,False,0.100,-0.464,18.000,3.693,18.000,1.931,coast,3.693,18.000,1.931,,agree,comfort,3.693,Both agents propose the same power.,False,False,18.000
+dynamic,25.250,False,0.100,-0.587,18.000,3.717,18.000,2.038,coast,3.717,18.000,2.038,,agree,comfort,3.717,Both agents propose the same power.,False,False,18.000
+dynamic,25.500,False,0.100,-0.696,18.000,3.739,18.000,2.146,coast,3.739,18.000,2.146,,agree,comfort,3.739,Both agents propose the same power.,False,False,18.000
+dynamic,25.750,False,0.100,-0.788,18.000,3.758,18.000,2.252,coast,3.758,18.000,2.252,,agree,comfort,3.758,Both agents propose the same power.,False,False,18.000
+dynamic,26.000,False,0.100,-0.864,18.000,3.773,18.000,2.302,coast,3.773,18.000,2.302,,agree,comfort,3.773,Both agents propose the same power.,False,False,18.000
+dynamic,26.250,False,0.100,-0.923,18.000,3.785,18.000,2.350,coast,3.785,18.000,2.350,,agree,comfort,3.785,Both agents propose the same power.,False,False,18.000
+dynamic,26.500,False,0.100,-0.966,18.000,3.793,18.000,2.396,coast,3.793,18.000,2.396,,agree,comfort,3.793,Both agents propose the same power.,False,False,18.000
+dynamic,26.750,False,0.100,-0.991,18.000,3.798,18.000,2.441,coast,3.798,18.000,2.441,,agree,comfort,3.798,Both agents propose the same power.,False,False,18.000
+dynamic,27.000,False,0.100,-1.000,18.000,3.800,18.000,2.484,coast,3.800,18.000,2.484,,agree,comfort,3.800,Both agents propose the same power.,False,False,18.000
+dynamic,27.250,False,0.100,-0.991,18.000,3.798,18.000,2.584,preheat,8.000,18.347,2.586,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.798,Both feasible; over 4 h comfort is cheaper (€2.584 vs €2.586).,False,False,18.000
+dynamic,27.500,False,0.100,-0.966,18.000,3.793,18.000,2.682,preheat,8.000,18.348,2.684,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.793,Both feasible; over 4 h comfort is cheaper (€2.682 vs €2.684).,False,False,18.000
+dynamic,27.750,False,0.100,-0.923,18.000,3.785,18.000,2.777,preheat,8.000,18.348,2.789,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.785,Both feasible; over 4 h comfort is cheaper (€2.777 vs €2.789).,False,False,18.000
+dynamic,28.000,False,0.100,-0.864,18.000,8.000,18.349,2.870,preheat,8.000,18.349,2.870,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.349
+dynamic,28.250,False,0.100,-0.788,18.349,8.000,18.694,2.856,preheat,8.000,18.694,2.856,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.694
+dynamic,28.500,False,0.100,-0.696,18.694,8.000,19.035,2.838,preheat,8.000,19.035,2.838,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.035
+dynamic,28.750,False,0.100,-0.587,19.035,8.000,19.372,2.819,preheat,8.000,19.372,2.819,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.372
+dynamic,29.000,False,0.100,-0.464,19.372,8.000,19.705,2.796,preheat,8.000,19.705,2.796,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.705
+dynamic,29.250,False,0.100,-0.326,19.705,8.000,20.035,2.596,preheat,8.000,20.035,2.596,,agree,comfort,8.000,Both agents propose the same power.,False,False,20.035
+dynamic,29.500,False,0.100,-0.173,20.035,8.000,20.362,2.396,preheat,8.000,20.362,2.396,,agree,comfort,8.000,Both agents propose the same power.,False,False,20.362
+dynamic,29.750,False,0.100,-0.007,20.362,5.742,20.500,2.196,preheat,8.000,20.687,2.175,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€2.175 vs €2.196).,False,False,20.687
+dynamic,30.000,True,0.140,0.172,20.687,1.845,20.500,1.975,preheat,8.000,21.009,1.980,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,1.845,Both feasible; over 4 h comfort is cheaper (€1.975 vs €1.980).,False,False,20.500
+dynamic,30.250,True,0.140,0.363,20.500,4.027,20.500,1.910,preheat,8.000,20.828,1.913,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,4.027,Both feasible; over 4 h comfort is cheaper (€1.910 vs €1.913).,False,False,20.500
+dynamic,30.500,True,0.140,0.565,20.500,3.987,20.500,1.769,preheat,8.000,20.832,1.772,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,3.987,Both feasible; over 4 h comfort is cheaper (€1.769 vs €1.772).,False,False,20.500
+dynamic,30.750,True,0.140,0.778,20.500,3.944,20.500,1.630,preheat,8.000,20.835,1.572,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€1.572 vs €1.630).,False,False,20.835
+dynamic,31.000,True,0.200,1.000,20.835,0.000,20.507,1.292,curtail,0.000,20.507,1.292,,agree,comfort,0.000,Both agents propose the same power.,False,False,20.507
+dynamic,31.250,True,0.200,1.231,20.507,3.767,20.500,1.292,curtail,0.000,20.189,1.289,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.289 vs €1.292).,False,False,20.189
+dynamic,31.500,True,0.200,1.469,20.189,7.511,20.500,1.292,curtail,0.000,19.879,1.283,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.511,"Energy proposal would reach 19.88 °C, outside the comfort band.",False,True,20.500
+dynamic,31.750,True,0.200,1.714,20.500,3.757,20.500,1.004,curtail,0.000,20.189,1.001,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.001 vs €1.004).,False,False,20.189
+dynamic,32.000,True,0.200,1.965,20.189,7.402,20.500,1.088,curtail,0.000,19.888,1.079,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.402,"Energy proposal would reach 19.89 °C, outside the comfort band.",False,True,20.500
+dynamic,32.250,True,0.200,2.220,20.500,3.656,20.500,0.803,curtail,0.000,20.198,0.800,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€0.800 vs €0.803).,False,False,20.198
+dynamic,32.500,True,0.200,2.478,20.198,7.200,20.500,0.884,curtail,0.000,19.905,0.824,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.200,"Energy proposal would reach 19.90 °C, outside the comfort band.",False,True,20.500
+dynamic,32.750,True,0.200,2.738,20.500,3.552,20.500,0.607,curtail,0.000,20.206,0.535,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€0.535 vs €0.607).,False,False,20.206
+dynamic,33.000,False,0.140,3.000,20.206,0.000,19.922,0.616,coast,0.000,19.922,0.616,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.922
+dynamic,33.250,False,0.140,3.262,19.922,0.000,19.647,0.697,coast,0.000,19.647,0.697,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.647
+dynamic,33.500,False,0.140,3.522,19.647,0.000,19.380,0.777,coast,0.000,19.380,0.777,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.380
+dynamic,33.750,False,0.140,3.780,19.380,0.000,19.122,0.856,coast,0.000,19.122,0.856,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.122
+dynamic,34.000,False,0.140,4.035,19.122,0.000,18.873,0.935,coast,0.000,18.873,0.935,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.873
+dynamic,34.250,False,0.140,4.286,18.873,0.000,18.632,1.215,coast,0.000,18.632,1.215,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.632
+dynamic,34.500,False,0.140,4.531,18.632,0.000,18.399,1.495,coast,0.000,18.399,1.495,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.399
+dynamic,34.750,False,0.140,4.769,18.399,0.000,18.173,1.775,coast,0.000,18.173,1.775,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.173
+dynamic,35.000,False,0.140,5.000,18.173,0.536,18.000,2.055,coast,0.536,18.000,2.055,,agree,comfort,0.536,Both agents propose the same power.,False,False,18.000
+dynamic,35.250,False,0.140,5.222,18.000,2.556,18.000,2.316,coast,2.556,18.000,2.316,,agree,comfort,2.556,Both agents propose the same power.,False,False,18.000
+dynamic,35.500,False,0.140,5.435,18.000,2.513,18.000,2.398,coast,2.513,18.000,2.398,,agree,comfort,2.513,Both agents propose the same power.,False,False,18.000
+dynamic,35.750,False,0.140,5.637,18.000,2.473,18.000,2.405,coast,2.473,18.000,2.405,,agree,comfort,2.473,Both agents propose the same power.,False,False,18.000
+dynamic,36.000,False,0.140,5.828,18.000,2.434,18.000,2.413,coast,2.434,18.000,2.413,,agree,comfort,2.434,Both agents propose the same power.,False,False,18.000
+dynamic,36.250,False,0.140,6.007,18.000,2.399,18.000,2.424,coast,2.399,18.000,2.424,,agree,comfort,2.399,Both agents propose the same power.,False,False,18.000
+dynamic,36.500,False,0.140,6.173,18.000,2.365,18.000,2.436,coast,2.365,18.000,2.436,,agree,comfort,2.365,Both agents propose the same power.,False,False,18.000
+dynamic,36.750,False,0.140,6.326,18.000,2.335,18.000,2.450,coast,2.335,18.000,2.450,,agree,comfort,2.335,Both agents propose the same power.,False,False,18.000
+dynamic,37.000,False,0.140,6.464,18.000,2.307,18.000,2.465,coast,2.307,18.000,2.465,,agree,comfort,2.307,Both agents propose the same power.,False,False,18.000
+dynamic,37.250,False,0.140,6.587,18.000,2.283,18.000,2.525,preheat,8.000,18.473,2.534,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.283,Both feasible; over 4 h comfort is cheaper (€2.525 vs €2.534).,False,False,18.000
+dynamic,37.500,False,0.140,6.696,18.000,2.261,18.000,2.587,preheat,8.000,18.474,2.601,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.261,Both feasible; over 4 h comfort is cheaper (€2.587 vs €2.601).,False,False,18.000
+dynamic,37.750,False,0.140,6.788,18.000,2.242,18.000,2.651,preheat,8.000,18.476,2.668,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.242,Both feasible; over 4 h comfort is cheaper (€2.651 vs €2.668).,False,False,18.000
+dynamic,38.000,False,0.140,6.864,18.000,8.000,18.477,2.717,preheat,8.000,18.477,2.717,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.477
+dynamic,38.250,False,0.140,6.923,18.477,8.000,18.947,2.584,preheat,8.000,18.947,2.584,,agree,comfort,8.000,Both agents propose the same power.,False,False,18.947
+dynamic,38.500,False,0.140,6.966,18.947,8.000,19.410,2.453,preheat,8.000,19.410,2.453,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.410
+dynamic,38.750,False,0.140,6.991,19.410,8.000,19.866,2.323,preheat,8.000,19.866,2.323,,agree,comfort,8.000,Both agents propose the same power.,False,False,19.866
+dynamic,39.000,False,0.140,7.000,19.866,8.000,20.315,2.196,preheat,8.000,20.315,2.196,,agree,comfort,8.000,Both agents propose the same power.,False,False,20.315
+dynamic,39.250,False,0.140,6.991,20.315,4.907,20.500,2.071,preheat,8.000,20.756,2.073,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,4.907,Both feasible; over 4 h comfort is cheaper (€2.071 vs €2.073).,False,False,20.500
+dynamic,39.500,False,0.140,6.966,20.500,2.707,20.500,2.057,preheat,8.000,20.937,2.061,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.707,Both feasible; over 4 h comfort is cheaper (€2.057 vs €2.061).,False,False,20.500
+dynamic,39.750,False,0.140,6.923,20.500,2.715,20.500,2.122,preheat,8.000,20.937,2.126,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.715,Both feasible; over 4 h comfort is cheaper (€2.122 vs €2.126).,False,False,20.500
+dynamic,40.000,True,0.140,6.864,20.500,2.727,20.500,2.189,preheat,8.000,20.936,2.193,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.727,Both feasible; over 4 h comfort is cheaper (€2.189 vs €2.193).,False,False,20.500
+dynamic,40.250,True,0.140,6.788,20.500,2.742,20.500,2.208,preheat,8.000,20.934,2.213,comfort (reach setpoint) vs cost (preheat),min horizon cost,comfort,2.742,Both feasible; over 4 h comfort is cheaper (€2.208 vs €2.213).,False,False,20.500
+dynamic,40.500,True,0.140,6.696,20.500,2.761,20.500,2.230,preheat,8.000,20.933,2.199,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€2.199 vs €2.230).,False,False,20.933
+dynamic,40.750,True,0.140,6.587,20.933,0.000,20.696,2.038,preheat,8.000,21.357,1.935,comfort (reach setpoint) vs cost (preheat),min horizon cost,energy,8.000,Both feasible; over 4 h energy is cheaper (€1.935 vs €2.038).,False,False,21.357
+dynamic,41.000,True,0.200,6.464,21.357,0.000,21.111,1.776,curtail,0.000,21.111,1.776,,agree,comfort,0.000,Both agents propose the same power.,False,False,21.111
+dynamic,41.250,True,0.200,6.326,21.111,0.000,20.866,1.899,curtail,0.000,20.866,1.899,,agree,comfort,0.000,Both agents propose the same power.,False,False,20.866
+dynamic,41.500,True,0.200,6.173,20.866,0.000,20.624,2.023,curtail,0.000,20.624,2.023,,agree,comfort,0.000,Both agents propose the same power.,False,False,20.624
+dynamic,41.750,True,0.200,6.007,20.624,1.427,20.500,2.149,curtail,0.000,20.382,2.148,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.148 vs €2.149).,False,False,20.382
+dynamic,42.000,True,0.200,5.828,20.382,4.338,20.500,2.276,curtail,0.000,20.141,2.272,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.272 vs €2.276).,False,False,20.141
+dynamic,42.250,True,0.200,5.637,20.141,7.239,20.500,2.365,curtail,0.000,19.902,2.357,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.239,"Energy proposal would reach 19.90 °C, outside the comfort band.",False,True,20.500
+dynamic,42.500,True,0.200,5.435,20.500,3.013,20.500,2.097,curtail,0.000,20.251,2.094,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.094 vs €2.097).,False,False,20.251
+dynamic,42.750,True,0.200,5.222,20.251,6.019,20.500,2.190,curtail,0.000,20.003,2.184,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€2.184 vs €2.190).,False,False,20.003
+dynamic,43.000,True,0.200,5.000,20.003,8.000,20.416,2.280,curtail,0.000,19.755,2.270,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,8.000,"Energy proposal would reach 19.75 °C, outside the comfort band.",False,True,20.416
+dynamic,43.250,True,0.200,4.769,20.416,4.149,20.500,1.880,curtail,0.000,20.157,1.877,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.877 vs €1.880).,False,False,20.157
+dynamic,43.500,True,0.200,4.531,20.157,7.274,20.500,1.877,curtail,0.000,19.899,1.833,comfort (reach setpoint) vs cost (curtail),feasibility,comfort,7.274,"Energy proposal would reach 19.90 °C, outside the comfort band.",False,True,20.500
+dynamic,43.750,True,0.200,4.286,20.500,3.243,20.500,1.513,curtail,0.000,20.232,1.462,comfort (reach setpoint) vs cost (curtail),min horizon cost,energy,0.000,Both feasible; over 4 h energy is cheaper (€1.462 vs €1.513).,False,False,20.232
+dynamic,44.000,True,0.140,4.035,20.232,6.482,20.500,1.462,coast,0.432,20.000,1.458,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,0.432,Both feasible; over 4 h energy is cheaper (€1.458 vs €1.462).,False,False,20.000
+dynamic,44.250,True,0.140,3.780,20.000,8.000,20.393,1.443,coast,3.244,20.000,1.440,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.244,Both feasible; over 3.75 h energy is cheaper (€1.440 vs €1.443).,False,False,20.000
+dynamic,44.500,True,0.140,3.522,20.000,8.000,20.389,1.326,coast,3.296,20.000,1.323,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.296,Both feasible; over 3.5 h energy is cheaper (€1.323 vs €1.326).,False,False,20.000
+dynamic,44.750,True,0.140,3.262,20.000,8.000,20.384,1.207,coast,3.348,20.000,1.204,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.348,Both feasible; over 3.25 h energy is cheaper (€1.204 vs €1.207).,False,False,20.000
+dynamic,45.000,True,0.140,3.000,20.000,8.000,20.380,1.086,coast,3.400,20.000,1.083,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.400,Both feasible; over 3 h energy is cheaper (€1.083 vs €1.086).,False,False,20.000
+dynamic,45.250,True,0.140,2.738,20.000,8.000,20.376,0.964,coast,3.452,20.000,0.960,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.452,Both feasible; over 2.75 h energy is cheaper (€0.960 vs €0.964).,False,False,20.000
+dynamic,45.500,True,0.140,2.478,20.000,8.000,20.372,0.840,coast,3.504,20.000,0.820,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.504,Both feasible; over 2.5 h energy is cheaper (€0.820 vs €0.840).,False,False,20.000
+dynamic,45.750,True,0.140,2.220,20.000,8.000,20.367,0.698,coast,3.556,20.000,0.651,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.556,Both feasible; over 2.25 h energy is cheaper (€0.651 vs €0.698).,False,False,20.000
+dynamic,46.000,True,0.100,1.965,20.000,8.000,20.363,0.526,coast,3.607,20.000,0.524,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.607,Both feasible; over 2 h energy is cheaper (€0.524 vs €0.526).,False,False,20.000
+dynamic,46.250,True,0.100,1.714,20.000,8.000,20.359,0.433,coast,3.657,20.000,0.431,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.657,Both feasible; over 1.75 h energy is cheaper (€0.431 vs €0.433).,False,False,20.000
+dynamic,46.500,True,0.100,1.469,20.000,8.000,20.355,0.340,coast,3.706,20.000,0.293,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.706,Both feasible; over 1.5 h energy is cheaper (€0.293 vs €0.340).,False,False,20.000
+dynamic,46.750,True,0.100,1.231,20.000,8.000,20.351,0.200,coast,3.754,20.000,0.094,comfort (reach setpoint) vs cost (coast),min horizon cost,energy,3.754,Both feasible; over 1.25 h energy is cheaper (€0.094 vs €0.200).,False,False,20.000
+dynamic,47.000,False,0.100,1.000,20.000,0.000,19.686,0.000,coast,0.000,19.686,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.686
+dynamic,47.250,False,0.100,0.778,19.686,0.000,19.373,0.000,coast,0.000,19.373,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.373
+dynamic,47.500,False,0.100,0.565,19.373,0.000,19.063,0.000,coast,0.000,19.063,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,19.063
+dynamic,47.750,False,0.100,0.363,19.063,0.000,18.753,0.000,coast,0.000,18.753,0.000,,agree,comfort,0.000,Both agents propose the same power.,False,False,18.753

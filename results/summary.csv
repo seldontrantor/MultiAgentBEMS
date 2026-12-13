@@ -1,0 +1,5 @@
+scenario,controller,energy_kWh,cost_eur,violation_degCh,overrides,infeasible
+constant,Thermostat baseline,162.112,22.561,0.000,,
+constant,Multi-agent,157.806,21.961,0.000,0,0
+dynamic,Thermostat baseline,162.112,22.083,0.000,,
+dynamic,Multi-agent,159.609,21.004,0.000,12,0
